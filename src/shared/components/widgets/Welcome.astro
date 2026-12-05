@@ -114,7 +114,7 @@ const lottieSrc = url(welcomeConfig.lottieSrc || "/lottie/welcome.json");
 </style>
 
 <script>
-  // 中文欢迎语的「本地梗」数据（src/data/welcome-cn.json）。下面那段是 is:inline
+  // 中文欢迎语的「本地梗」数据（shared/i18n/welcome-cn.json）。下面那段是 is:inline
   // 脚本，不能 import，所以在模块脚本里挂一次全局；JSON 跟着组件一起打包。
   import welcomeCn from "@/shared/i18n/welcome-cn.json";
 
@@ -305,7 +305,7 @@ const lottieSrc = url(welcomeConfig.lottieSrc || "/lottie/welcome.json");
     /**
      * 取这个城市的『本地梗』。
      *
-     * 数据在 src/data/welcome-cn.json，由模块脚本挂到 window 上 —— 但模块脚本是
+     * 数据在 shared/i18n/welcome-cn.json，由模块脚本挂到 window 上 —— 但模块脚本是
      * defer 的，可能比这段内联脚本晚执行，所以这里等一下事件（最多 1.5 秒，
      * 拿不到就退回普通模板，绝不因为一段欢迎语卡住页面）。
      */

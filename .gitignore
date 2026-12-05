@@ -56,3 +56,6 @@ public/emoji/*
 !public/emoji/*.json
 
 docs
+
+# 一次性调查产物（.audit/spec-sheet.json 可重跑生成）
+.audit

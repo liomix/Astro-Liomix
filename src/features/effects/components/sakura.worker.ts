@@ -5,7 +5,7 @@
  * 在 Dedicated Worker 线程内运行樱花绘制循环,通过 OffscreenCanvas 绘制,
  * 完全脱离主线程,避免页面切换(Swup)时主线程阻塞导致樱花掉帧。
  *
- * 通信协议见 src/types/sakura-worker.ts
+ * 通信协议见 features/effects/types.ts
  */
 import type {
 	SakuraConfig,

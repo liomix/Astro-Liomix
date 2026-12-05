@@ -119,8 +119,8 @@ html {
 }
 
 @layer components {
-    /* 主题切换的圆形揭示由 src/styles/light-dark-switch.css 与
-       src/utils/light-dark-switch.ts 负责（前者不分层，优先级高于这里）。
+    /* 主题切换的圆形揭示由 features/theme/styles/light-dark-switch.css 与
+       features/theme/lib/light-dark-switch.ts 负责（前者不分层，优先级高于这里）。
        旧的交叉淡入规则与写死的 z-index 已移除，否则会盖掉揭示动画的层级控制。 */
     /* 确保边框和分隔线元素在主题切换时有更明确的过渡时长 */
     .transition,

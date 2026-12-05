@@ -1,7 +1,7 @@
 /**
  * 主题切换的圆形揭示（View Transitions API 快照层样式）。
  *
- * 扩散/收敛动画由 src/utils/light-dark-switch.ts 用 Web Animations 直接打在两层的
+ * 扩散/收敛动画由 features/theme/lib/light-dark-switch.ts 用 Web Animations 直接打在两层的
  * 伪元素上，这里只做两件事：
  *   1. 关掉浏览器默认的交叉淡入，否则会和圆形揭示叠在一起变糊
  *      （对应 tweb 的 `.no-view-transition` 规则）；

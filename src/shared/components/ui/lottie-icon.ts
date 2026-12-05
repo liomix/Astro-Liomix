@@ -177,7 +177,7 @@ function defineElement(): void {
 
 export function registerDynamicLottieIcons(): void {
 	if (typeof window === "undefined") return;
-	// 尺寸、放大倍率、配色全在 src/styles/lottie-icon.css（随 main.css 打包）。
+	// 尺寸、放大倍率、配色全在 shared/styles/lottie-icon.css（随 main.css 打包）。
 	// 以前这里是运行时往 <head> 注入 <style>，Swup 换页时 head 被整份替换、
 	// 注入的节点被删掉且不会补回，图标就会按素材原始 1080×1000 画成巨大红心。
 	if (!customElements.get("dynamic-lottie-icon")) defineElement();
